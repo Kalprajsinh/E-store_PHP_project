@@ -1,10 +1,6 @@
 # E-Commerce Website 
 <img src="https://github.com/Kalprajsinh/E-store_PHP_project/assets/96036005/c4b714a8-3b6c-4e1d-8eb5-c34149707dfb" alt="E-Commerce Website Icon" width="40" height="40">
 
-## Live Demo
-
-Check out the live demo of the website: [E-Store_Site_Kalpraj](http://e-storesitekalpraj.rf.gd/Home.php)
-
 ## Description
 
 This is an e-commerce website built using Bootstrap, PHP, and MySQL. The project includes user registration, login, and cart management functionalities. It also integrates the LocalText SMS API for sending personalized notifications to users when products fall within their budget.
